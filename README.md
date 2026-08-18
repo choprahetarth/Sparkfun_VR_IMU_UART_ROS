@@ -1,5 +1,7 @@
+
+
 ## Description 
-While working on the a robotics research project involving ROS, I noticed that the IMU I have been using, namely ["Sparkfun's VR IMU"](https://www.sparkfun.com/products/14686) did not have a ROS Package. Hooking it up to an Arduino board, and adding publishers and subscribers seemed to do the trick, but a special UART-RVC mode worked directly using an FTDI Interface. And hence, I developed a small script to make sure the IMU runs without using an Ardunio.
+While working on the a robotics research project involving ROS, I noticed that the IMU I have been using, namely ["Sparkfun's VR IMU"](https://www.sparkfun.com/products/14686) did not have a ROS Package. Hooking it up to an Arduino board, and adding publishers and subscribers seemed to do the trick, but a special UART-RVC mode worked directly using an FTDI Interface. And hence, I developed a small script to make sure the IMU runs without using an Arduino.
 Just Plug and Play!
 
 ## Hardware Setup
